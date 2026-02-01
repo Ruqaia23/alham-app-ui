@@ -105,7 +105,7 @@ class HomePage extends StatelessWidget {
 
             },
           ),
-          // في الصفحة الرئيسية
+
 
     // الكاردات
     SizedBox(
@@ -117,7 +117,7 @@ class HomePage extends StatelessWidget {
         child: Row(
           textDirection: TextDirection.rtl,
           children: [
-            // كارد 1 - بدون نجمة
+
             ProjectCard(
               projectName: "الهم",
   imageUrl: 'assets/images/لوقو_ألهم-05--.png',
@@ -126,20 +126,19 @@ class HomePage extends StatelessWidget {
 
             const SizedBox(width: 16),
 
-            // كارد 2 - بدون نجمة
+
             ProjectCard(
               projectName: 'اسم المشروع',
-              imageUrl: null, // بدون صورة
+              imageUrl: null,
               isFeatured: false,
             ),
 
             const SizedBox(width: 16),
 
-            // كارد 3 - مع نجمة "أهم"
             ProjectCard(
               projectName: 'اسم المشروع',
               imageUrl: 'https://example.com/image3.jpg',
-              isFeatured: true, // يظهر "أهم" مع النجمة
+              isFeatured: true,
             ),
 
 

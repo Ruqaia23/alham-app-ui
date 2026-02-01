@@ -35,6 +35,7 @@ appBar:AppBar (
           },
         ),
         title: Text(
+
           "ادخل تفاصيل مشروعك ",
           style: AppTextStyles.bold(20, AppColor.white),
         ),
